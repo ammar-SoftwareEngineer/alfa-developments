@@ -1201,10 +1201,7 @@ html {
 
 .services-section {
   position: relative;
-  text-align: right;
-  background: linear-gradient(165deg, #f8fafc 0%, #eef2f7 45%, #e2eaf6 100%);
-  border: 1px solid rgba(29, 74, 151, 0.08);
-  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.06);
+
 
   .service-card {
     display: flex;
