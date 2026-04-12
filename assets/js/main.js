@@ -30,7 +30,7 @@
     =============================*/
     $window.on("scroll", () => {
       $backTopDiv.toggleClass("show", $window.scrollTop() > 100);
-      $nav.toggleClass("fixed", $window.scrollTop() > navHeight);
+      $nav.toggleClass("fixed-top", $window.scrollTop() > navHeight);
     });
 
     $backTopLink.on("click", (e) => {

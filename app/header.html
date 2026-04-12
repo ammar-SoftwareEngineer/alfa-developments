@@ -1,18 +1,14 @@
-<nav class="navbar navbar-expand-lg fixed-top top-0 start-0 py-md-4 py-0">
-  <div
-    class="container d-flex justify-content-between align-items-center w-100 "
-  >
-    <!-- Logo -->
-    <a class="navbar-brand" href="index.html">
+<nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid d-flex justify-content-between align-items-center w-100 px-md-5 px-3">
+    <a class="navbar-brand w-auto" href="index.html">
       <img
         src="./assets/images/logo/logo.png"
-        alt="أجريكا — حلول زراعية ذكية"
+        alt="ألفا للتنمية العمرانية"
         width="90"
       />
     </a>
 
     <div class="d-flex d-lg-none align-items-center gap-2">
-      <!-- Mobile Toggle -->
       <button
         class="navbar-toggler shadow-none border-0"
         type="button"
@@ -24,26 +20,94 @@
         <i class="fas fa-bars fs-2"></i>
       </button>
     </div>
-    <div class="collapse navbar-collapse justify-content-center "
-    id="navbarSupportedContent">
-      <ul class="navbar-nav gap-4 align-items-center">
+    <div class="collapse navbar-collapse justify-content-between" id="navbarSupportedContent">
+      <ul class="navbar-nav gap-lg-2 gap-0 align-items-lg-center mx-auto ">
         <li class="nav-item">
           <a class="nav-link" href="./index.html">الرئيسية</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="./about.html">من نحن</a>
+          <a class="nav-link" href="./about.html">نبذة عنا</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link "
+            href="#"
+            id="navProjectsDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+            >مشاريعنا
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navProjectsDropdown">
+            <li><a class="dropdown-item" href="./projects.html">الكل</a></li>
+            <li><a class="dropdown-item" href="./projects.html">القرنفل</a></li>
+            <li><a class="dropdown-item" href="./projects.html">كمبوند المعادى</a></li>
+            <li><a class="dropdown-item" href="./projects.html">النرجس الجديدة</a></li>
+            <li><a class="dropdown-item" href="./projects.html">بيت الوطن</a></li>
+            <li><a class="dropdown-item" href="./projects.html">البنفسج</a></li>
+            <li><a class="dropdown-item" href="./projects.html">الأندلس</a></li>
+            <li><a class="dropdown-item" href="./projects.html">شمال الرحاب</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./index.html#offers">العروض</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link "
+            href="#"
+            id="navPastDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+            >سابقه الاعمال
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navPastDropdown">
+            <li><a class="dropdown-item" href="./index.html#past-projects">الكل</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">البنفسج</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">النخيل</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">النرجس</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">القرنفل</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">الأندلس</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">الحى الأول</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">الأمن العام</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">الياسمين</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">غرب ارابيلا</a></li>
+            <li><a class="dropdown-item" href="./index.html#past-projects">جنوب الاكاديمية</a></li>
+          </ul>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="./services.html">الخدمات</a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./projects.html">مشاريعنا</a>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link "
+            href="#"
+            id="navTrackDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+            >تابع مشروعك
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navTrackDropdown">
+            <li><a class="dropdown-item" href="./contact.html">الكل</a></li>
+            <li><a class="dropdown-item" href="./contact.html">كمبوند المعادي</a></li>
+            <li><a class="dropdown-item" href="./contact.html">الأندلس</a></li>
+            <li><a class="dropdown-item" href="./contact.html">القرنفل فيلات</a></li>
+          </ul>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./blogs.html">المقالات</a>
+       
+      </ul>
+      <ul class="navbar-nav gap-lg-2 gap-0 align-items-lg-center ">
+        <li class="nav-item ">
+          <a class=" btn-contact" href="./contact.html">اتصل بنا</a>
         </li>
+      
         <li class="nav-item">
-          <a class="nav-link" href="./contact.html">اتصل بنا</a>
+          <a href="#" class="btn-lang">EN</a>
         </li>
       </ul>
     </div>
@@ -59,7 +123,7 @@
       <a class="navbar-brand w-100" href="./index.html">
         <img
           src="./assets/images/logo/logo.png"
-          alt="أجريكا — حلول زراعية متكاملة"
+          alt="ألفا للتنمية العمرانية"
           width="125"
         />
       </a>
@@ -72,39 +136,105 @@
     </div>
 
     <div class="offcanvas-body">
-      <ul class="navbar-nav gap-2">
+      <ul class="navbar-nav gap-1">
         <li class="nav-item">
           <a class="nav-link" href="./index.html">الرئيسية</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="./about.html">من نحن</a>
+          <a class="nav-link" href="./about.html">عن الشركة</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link d-flex justify-content-between align-items-center"
+            data-bs-toggle="collapse"
+            href="#offcanvasProjectsSub"
+            role="button"
+            aria-expanded="false"
+            aria-controls="offcanvasProjectsSub"
+          >
+            مشاريعنا
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <div class="collapse" id="offcanvasProjectsSub">
+            <ul class="list-unstyled border-start border-2 ps-3 ms-1 my-2 border-secondary-subtle">
+              <li><a class="nav-link py-1 small" href="./projects.html">الكل</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">القرنفل</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">كمبوند المعادى</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">النرجس الجديدة</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">بيت الوطن</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">البنفسج</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">الأندلس</a></li>
+              <li><a class="nav-link py-1 small" href="./projects.html">شمال الرحاب</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./index.html#offers">العروض</a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link d-flex justify-content-between align-items-center"
+            data-bs-toggle="collapse"
+            href="#offcanvasPastSub"
+            role="button"
+            aria-expanded="false"
+            aria-controls="offcanvasPastSub"
+          >
+            سابقه الاعمال
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <div class="collapse" id="offcanvasPastSub">
+            <ul class="list-unstyled border-start border-2 ps-3 ms-1 my-2 border-secondary-subtle">
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">الكل</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">البنفسج</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">النخيل</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">النرجس</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">القرنفل</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">الأندلس</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">الحى الأول</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">الأمن العام</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">الياسمين</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">غرب ارابيلا</a></li>
+              <li><a class="nav-link py-1 small" href="./index.html#past-projects">جنوب الاكاديمية</a></li>
+            </ul>
+          </div>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="./services.html">الخدمات</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="./projects.html">مشاريعنا</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./blogs.html">المقالات</a>
+          <a
+            class="nav-link d-flex justify-content-between align-items-center"
+            data-bs-toggle="collapse"
+            href="#offcanvasTrackSub"
+            role="button"
+            aria-expanded="false"
+            aria-controls="offcanvasTrackSub"
+          >
+            تابع مشروعك
+            <i class="fas fa-chevron-down small opacity-75" aria-hidden="true"></i>
+          </a>
+          <div class="collapse" id="offcanvasTrackSub">
+            <ul class="list-unstyled border-start border-2 ps-3 ms-1 my-2 border-secondary-subtle">
+              <li><a class="nav-link py-1 small" href="./contact.html">الكل</a></li>
+              <li><a class="nav-link py-1 small" href="./contact.html">كمبوند المعادي</a></li>
+              <li><a class="nav-link py-1 small" href="./contact.html">الأندلس</a></li>
+              <li><a class="nav-link py-1 small" href="./contact.html">القرنفل فيلات</a></li>
+            </ul>
+          </div>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="./contact.html">اتصل بنا</a>
         </li>
+  
       </ul>
-      <!-- Contact Info -->
       <ul class="list-unstyled list-contact px-2 pt-4 rounded-4">
         <li class="mb-4 pb-2 border-bottom">
           <div class="d-flex align-items-center gap-3">
             <i class="fa-solid fa-envelope fs-5 main-color"></i>
             <div>
               <h3 class="fs-6 fw-bold">البريد</h3>
-              <a
-                href="mailto:info@agrka.com"
-                class="text-decoration-none fs-6"
-              >
-                info@agrka.com
-              </a>
+              <a href="mailto:info@alfa-developments.com" class="text-decoration-none fs-6 small">info@alfa-developments.com</a>
             </div>
           </div>
         </li>
@@ -113,8 +243,7 @@
             <i class="fa-solid fa-phone-volume fs-5 main-color"></i>
             <div>
               <h3 class="fs-6 fw-bold">الهاتف</h3>
-              <a href="tel:+201123734611" class="fs-6 d-block">0112 373 4611</a>
-              <a href="tel:+201068743552" class="fs-6 d-block">0106 874 3552</a>
+              <a href="tel:+201000713131" class="fs-6 d-block" dir="ltr">+20 10 00713131</a>
             </div>
           </div>
         </li>
@@ -123,20 +252,10 @@
             <i class="fa-solid fa-map-marker-alt fs-5 main-color"></i>
             <div>
               <h3 class="fs-6 fw-bold">العنوان</h3>
-              <a href="#" class="fs-6">مصر — العنوان يُضاف لاحقًا</a>
+              <span class="fs-6 small">35 عمارات البنفسج — التسعين الشمالي، التجمع الأول</span>
             </div>
           </div>
         </li>
-
-        <!-- Social Links -->
-        <div class="footer-social d-flex align-items-center mt-5">
-          <a href="https://www.facebook.com/share/1C4enXQ2Aw/" target="_blank" class="social" aria-label="Facebook">
-            <i class="fab fa-facebook"></i>
-          </a>
-          <a href="https://www.facebook.com/share/1C59CDn1pQ/" target="_blank" class="social" aria-label="Facebook">
-          <i class="fab fa-facebook"></i>
-          </a>
-        </div>
       </ul>
     </div>
   </div>
