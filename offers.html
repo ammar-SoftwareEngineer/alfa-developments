@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
+  <!-- 
+  ##################################################
+  #                   Head / meta                  #
+  ##################################################
+-->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" href="./assets/images/logo/logo.png" type="image/x-icon">
@@ -11,7 +17,8 @@
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/media.css">
   <title>العروض العقارية — ألفا للتنمية العمرانية | القاهرة الجديدة</title>
-  <meta name="description" content="عروض ألفا للتنمية العمرانية: وحدات بالنرجس الجديدة، الأندلس، كمبوند الدبلوماسيين — شقق وبنتهاوس بمقدمات وتقسيط مرن. تواصل للتفاصيل.">
+  <meta name="description"
+    content="عروض ألفا للتنمية العمرانية: وحدات بالنرجس الجديدة، الأندلس، كمبوند الدبلوماسيين — شقق وبنتهاوس بمقدمات وتقسيط مرن. تواصل للتفاصيل.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.alfa-developments.com/offers.html">
   <meta property="og:locale" content="ar_EG">
@@ -21,95 +28,143 @@
   <meta property="og:url" content="https://www.alfa-developments.com/offers.html">
   <meta property="og:image" content="https://www.alfa-developments.com/assets/images/offers/1.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebPage","name":"العروض العقارية","description":"عروض وحدات سكنية بالقاهرة الجديدة","url":"https://www.alfa-developments.com/offers.html","isPartOf":{"@type":"WebSite","name":"ألفا للتنمية العمرانية","url":"https://www.alfa-developments.com/"}}
-  </script>
+
 </head>
+
 <body>
+  <!-- 
+  ##################################################
+  #                   Loading                      #
+  ##################################################
+-->
   <div class="loading" id="loader"></div>
+  <!-- 
+  ##################################################
+  #                   Header                       #
+  ##################################################
+-->
   <header class="header" id="header"></header>
 
-  <section class="hero-pages position-relative d-flex align-items-end">
-    <div class="container py-5 text-center text-white hero-content z-3 position-relative sd-hero__inner">
-      <h1 class="sd-hero__title fw-bold mb-4">العروض</h1>
+  <!-- 
+  ##################################################
+  #                   Hero                         #
+  ##################################################
+-->
+  <section class="hero-pages position-relative d-flex align-items-center"
+    style="background:url('./assets/images/about/bg.png') no-repeat center center; background-size: cover; background-attachment: fixed;">
+    <div class="container py-5 text-center text-white hero-content z-3 position-relative ">
+      <h1 class="hero-title fw-bold mb-4">العروض</h1>
       <nav aria-label="مسار التنقل">
-        <ol class="breadcrumb d-flex flex-wrap justify-content-center gap-1 gap-sm-2 align-items-center text-white mb-0">
-          <li class="breadcrumb-item"><a href="index.html" class="text-white text-decoration-none">الرئيسية</a></li>
-          <li class="text-white fs-5" aria-hidden="true">/</li>
-          <li class="breadcrumb-item fw-semibold active text-white fs-5" aria-current="page">العروض</li>
+        <ol class="breadcrumb d-flex  justify-content-center gap-1 gap-sm-2 align-items-center mb-0 ">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">الرئيسية</a></li>
+          <li class="fs-5" aria-hidden="true">/</li>
+          <li class="breadcrumb-item fw-semibold active fs-5" aria-current="page">العروض</li>
         </ol>
       </nav>
     </div>
   </section>
 
-  <main>
-    <section class="py-5 px-md-5" aria-labelledby="offers-intro-heading">
-      <div class="container-fluid px-md-5 px-3">
-        <div class="row justify-content-center">
-          <div class="col-lg-9 text-center mb-5" data-aos="fade-up">
-            <h2 id="offers-intro-heading" class="h3 fw-bold mb-3">عروض مختارة بألفا للتنمية العمرانية</h2>
-            <p class="text-secondary mb-0 lead">
-              نقدّم وحدات سكنية في مواقع مميزة بالقاهرة الجديدة — من شقق بانوراما إلى بنتهاوس — بخطط تقسيط تنافسية.
-              للاستفسار عن التوفر والأسعار الحالية، يسعدنا تواصلكم عبر صفحة <a href="./contact.html" class="text-decoration-none fw-semibold">اتصل بنا</a>.
-            </p>
+  <!-- 
+  ##################################################
+  #                   Offers grid                  #
+  ##################################################
+-->
+
+  <section class="offers-page-section py-5 px-md-5" >
+    <div class="container-fluid px-md-5 px-3">
+  
+
+      <div class="row g-4">
+        <!-- بطاقة 1 — نصوص من قسم العروض في index.html -->
+        <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden offers-page-card">
+            <img src="./assets/images/offers/1.webp" class="card-img-top" alt="204م شقة بحري ناصية بانوراما بالكامل" width="640" height="380" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="offers-page-card__badge">العروض</span>
+              <h3 class="ctitle">204م شقة بحري ناصية بانوراما بالكامل</h3>
+              <p class="cdesc">4 غرف ناصية — إطلالة بانوراما على أكبر ميدان بالنرجس الجديدة.</p>
+              <div class="pills">
+                <span class="pill">4 غرف</span><span class="pill">204م²</span>
+                <span class="pill g">مقدم 20٪</span><span class="pill">60 شهرًا</span>
+              </div>
+              <a href="./contact.html" class="btn-send mt-2">المزيد <i class="fas fa-arrow-left me-2" aria-hidden="true"></i></a>
+            </div>
           </div>
-        </div>
-
-        <div class="row g-4">
-          <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
-            <div class="card h-100 border-0 shadow-sm overflow-hidden">
-              <img src="./assets/images/offers/1.webp" class="card-img-top" alt="شقة 204 متر بحري ناصية بانوراما بالنرجس الجديدة" width="640" height="480" loading="lazy">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h5 card-title">204م² — شقة بحري ناصية بانوراما</h3>
-                <p class="card-text small text-secondary flex-grow-1">4 غرف — النرجس الجديدة — مقدم 20٪ وتقسيط حتى 60 شهرًا.</p>
-                <a href="./contact.html" class="btn btn-send align-self-start mt-2">اطلب التفاصيل</a>
+        </article>
+        <!-- بطاقة 2 -->
+        <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden offers-page-card">
+            <img src="./assets/images/offers/2.webp" class="card-img-top" alt="172م استلام فوري بحري بانوراما" width="640" height="380" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="offers-page-card__badge">العروض</span>
+              <h3 class="ctitle">172م استلام فوري بحري بانوراما</h3>
+              <p class="cdesc">الأندلس 1 — كاملة المرافق، جاهزة للسكن فورًا بإطلالة بحري.</p>
+              <div class="pills">
+                <span class="pill">172م²</span>
+                <span class="pill g">مقدم 50٪</span><span class="pill">سنتين</span>
               </div>
+              <a href="./contact.html" class="btn-send  mt-2">المزيد <i class="fas fa-arrow-left me-2" aria-hidden="true"></i></a>
             </div>
-          </article>
-          <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
-            <div class="card h-100 border-0 shadow-sm overflow-hidden">
-              <img src="./assets/images/offers/2.webp" class="card-img-top" alt="شقة 172 متر استلام فوري بحري بانوراما بالأندلس" width="640" height="480" loading="lazy">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h5 card-title">172م² — استلام فوري بحري</h3>
-                <p class="card-text small text-secondary flex-grow-1">الأندلس 1 — جاهزة للسكن بإطلالة بحري ومرافق كاملة.</p>
-                <a href="./contact.html" class="btn btn-send align-self-start mt-2">اطلب التفاصيل</a>
+          </div>
+        </article>
+        <!-- بطاقة 3 -->
+        <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden offers-page-card">
+            <img src="./assets/images/offers/3.webp" class="card-img-top" alt="بنت هاوس بسعر شقة على كمبوند الدبلوماسيين" width="640" height="380" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="offers-page-card__badge">العروض</span>
+              <h3 class="ctitle">بنت هاوس بسعر شقة على كمبوند الدبلوماسيين</h3>
+              <p class="cdesc">فيو شارع طلعت حرب — بنفس سعر الشقة العادية تمامًا.</p>
+              <div class="pills">
+                <span class="pill">بنت هاوس</span>
+                <span class="pill g">مقدم 20٪</span><span class="pill">60 شهرًا</span>
               </div>
+              <a href="./contact.html" class="btn-send  mt-2">المزيد <i class="fas fa-arrow-left me-2" aria-hidden="true"></i></a>
             </div>
-          </article>
-          <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
-            <div class="card h-100 border-0 shadow-sm overflow-hidden">
-              <img src="./assets/images/offers/3.webp" class="card-img-top" alt="بنت هاوس بسعر شقة كمبوند الدبلوماسيين" width="640" height="480" loading="lazy">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h5 card-title">بنت هاوس بسعر شقة</h3>
-                <p class="card-text small text-secondary flex-grow-1">كمبوند الدبلوماسيين — فيو شارع طلعت حرب — مقدم 20٪ و60 شهرًا.</p>
-                <a href="./contact.html" class="btn btn-send align-self-start mt-2">اطلب التفاصيل</a>
+          </div>
+        </article>
+        <!-- بطاقة 4 — نفس تفاصيل الشريحة الرابعة في index.html -->
+        <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+          <div class="card h-100 border-0 shadow-sm overflow-hidden offers-page-card">
+            <img src="./assets/images/offers/4.jpeg" class="card-img-top" alt="بنت هاوس بسعر شقة على كمبوند الدبلوماسيين" width="640" height="380" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <span class="offers-page-card__badge">العروض</span>
+              <h3 class="ctitle">بنت هاوس بسعر شقة على كمبوند الدبلوماسيين</h3>
+              <p class="cdesc">فيو شارع طلعت حرب — بنفس سعر الشقة العادية تمامًا.</p>
+              <div class="pills">
+                <span class="pill">بنت هاوس</span>
+                <span class="pill g">مقدم 20٪</span><span class="pill">60 شهرًا</span>
               </div>
+              <a href="./contact.html" class="btn-send  mt-2">المزيد <i class="fas fa-arrow-left me-2" aria-hidden="true"></i></a>
             </div>
-          </article>
-          <article class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
-            <div class="card h-100 border-0 shadow-sm overflow-hidden">
-              <img src="./assets/images/offers/4.jpeg" class="card-img-top" alt="عرض بنت هاوس إضافي كمبوند الدبلوماسيين" width="640" height="480" loading="lazy">
-              <div class="card-body d-flex flex-column">
-                <h3 class="h5 card-title">بنت هاوس — الدبلوماسيين</h3>
-                <p class="card-text small text-secondary flex-grow-1">نفس مزايا السعر التنافسي مع مساحات واسعة وإطلالات مميزة.</p>
-                <a href="./contact.html" class="btn btn-send align-self-start mt-2">اطلب التفاصيل</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <p class="text-center small text-muted mt-5 mb-0" data-aos="fade-up">
-          تخضع الأسعار والتوفر للتحديث؛ يُعتد بالتأكيد عبر فريق المبيعات.
-        </p>
+          </div>
+        </article>
       </div>
-    </section>
-  </main>
 
+     
+    </div>
+  </section>
+
+  <!-- 
+  ##################################################
+  #                   Footer                       #
+  ##################################################
+-->
   <footer id="footer" class="shadow"></footer>
+  <!-- 
+  ##################################################
+  #                   Back to top                  #
+  ##################################################
+-->
   <div class="back-to-top">
     <a id="back-top" href="#"><i class="fas fa-long-arrow-up"></i></a>
   </div>
 
+  <!-- 
+  ##################################################
+  #                   Scripts                      #
+  ##################################################
+-->
   <script src="./assets/js/jquery-3.7.1.min.js"></script>
   <script src="./assets/js/bootstrap.bundle.min.js"></script>
   <script src="./assets/js/swiper-bundle.min.js"></script>
@@ -122,4 +177,5 @@
     $("#footer").load("app/footer.html");
   </script>
 </body>
+
 </html>
