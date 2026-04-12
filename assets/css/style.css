@@ -1217,7 +1217,7 @@ html {
   }
   .special-offer-banner {
     overflow: hidden;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+   
     position: relative;
   height: 100%;
     border-radius: var(--radius-md);
@@ -1231,6 +1231,7 @@ html {
       height: 100%;
       object-fit: cover;
     }
+
   }
   
   .special-offer-content {
