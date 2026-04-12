@@ -23,7 +23,8 @@
     const navHeight = $nav.outerHeight();
     const $hero = $("#hero-pages");
     const $navLinks = $(".navbar-nav .nav-link");
-    const currentPage = window.location.pathname.split("/").pop();
+    const rawPath = window.location.pathname.split("/").pop() || "";
+    const currentPage = rawPath === "" ? "index.html" : rawPath;
 
     /*=============================
         Back To Top Button
@@ -43,8 +44,15 @@
         Active Navigation Link
     =============================*/
     $navLinks.each(function () {
-      const linkPage = $(this).attr("href").replace("./", "");
+      const href = $(this).attr("href") || "";
+      if (href === "#" || href === "./#" || href.startsWith("#")) return;
+      const linkPage = href.replace(/^\.\//, "").split("#")[0];
       $(this).toggleClass("active", linkPage === currentPage);
+    });
+
+    $(".btn-contact").each(function () {
+      const href = ($(this).attr("href") || "").replace(/^\.\//, "").split("#")[0];
+      $(this).toggleClass("active", href === currentPage);
     });
 
 
